@@ -1,9 +1,4 @@
-<img width="1918" height="868" alt="Screenshot 2026-12-05 175722" src="https://github.com/user-attachments/assets/9a1ef788-b06c-478c-9336-d066f78a749a" />
-<div align="center">
 
-<a href="https://www.sendlyshare.com/">
-  <img src="https://www.sendlyshare.com/sendly-mark.png" alt="SendlyShare logo" width="120" />
-</a>
 
 # SendlyShare: Fast, Account-Free Sharing & Privacy Tools
 
