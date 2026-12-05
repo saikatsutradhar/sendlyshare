@@ -1,5 +1,9 @@
 
 
+<a href="https://www.sendlyshare.com/">
+  <img src="https://www.sendlyshare.com/sendly-mark.png" alt="SendlyShare logo" width="120" />
+</a>
+
 # SendlyShare: Fast, Account-Free Sharing & Privacy Tools
 
 **Share files up to 1 GB, beam over Wi-Fi via WebRTC, and run dev tools locally.**
