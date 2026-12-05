@@ -4,8 +4,6 @@
   <img src="https://www.sendlyshare.com/sendly-mark.png" alt="SendlyShare Logo" width="84" />
 </a>
 
-
-
 # SendlyShare
 
 **Fast, account-free 1 GB file sharing, WebRTC peer-to-peer LAN drop, instant screen share, live notepad & browser-only developer tools.**
@@ -14,18 +12,25 @@
 [![Max Transfer](https://img.shields.io/badge/Cloud%20Transfer-Up%20to%201%20GB-0ea5e9?style=for-the-badge)](https://www.sendlyshare.com/)
 [![LAN P2P](https://img.shields.io/badge/Local%20Drop-WebRTC%20P2P-10b981?style=for-the-badge)](https://www.sendlyshare.com/pairdrop)
 [![Zero Logins](https://img.shields.io/badge/Accounts-Zero%20Required-6366f1?style=for-the-badge)](https://www.sendlyshare.com/about)
+[![Launched](https://img.shields.io/badge/Launched-March%202026-0f172a?style=for-the-badge)](https://www.sendlyshare.com/about)
 
-[Open Web App](https://www.sendlyshare.com/) • [Local Drop](https://www.sendlyshare.com/pairdrop) • [How It Works](https://www.sendlyshare.com/how-it-works) • [About](https://www.sendlyshare.com/about) • [Blog](https://www.sendlyshare.com/blog)
+[Open Web App](https://www.sendlyshare.com/) • [Local Drop](https://www.sendlyshare.com/pairdrop) • [Screen Share](https://www.sendlyshare.com/screen) • [Live Notepad](https://www.sendlyshare.com/notepad) • [How It Works](https://www.sendlyshare.com/how-it-works) • [About](https://www.sendlyshare.com/about)
+
+<br />
+
+<a href="https://www.sendlyshare.com/">
+  <img src="https://www.sendlyshare.com/thumbnail.png" alt="SendlyShare — Fast, Account-Free File Sharing & Privacy Tools" width="760" />
+</a>
 
 </div>
 
 ---
 
-## Why SendlyShare?
+## Overview
 
-Moving a build, PDF, or photo between devices — or checking a JSON payload or JWT token — shouldn't require creating an account, hitting a 25 MB email limit, or trusting sketchy ad-heavy sites.
+**SendlyShare** (also known as **Sendly**) is an independent, privacy-first web application built to eliminate the friction of everyday cross-device sharing and developer debugging.
 
-**SendlyShare** brings temporary encrypted transfers, direct LAN P2P sharing, real-time collaboration, and local browser utilities together in one clean, zero-login workspace.
+Instead of forcing signups, hitting 25 MB email attachment caps, installing desktop software, or pasting sensitive payloads into ad-heavy websites, SendlyShare gives you temporary encrypted file transfers, direct peer-to-peer LAN sharing, real-time collaboration, and local browser utilities in one fast tab.
 
 <div align="center">
   <img src="https://www.sendlyshare.com/images/about-hero.jpg" alt="SendlyShare Cross-Device Sharing & Privacy Tools" width="680" />
@@ -33,46 +38,29 @@ Moving a build, PDF, or photo between devices — or checking a JSON payload or 
 
 ---
 
-## Core Services
+## Transfer Modes at a Glance
 
-| Tool | What It Does | Link |
-| :--- | :--- | :--- |
-| **File Transfer** | Send files up to **1 GB** with 6-digit PINs, QR codes, auto-expiry & optional browser-side AES lock (up to 50 MB) | [sendlyshare.com](https://www.sendlyshare.com/) |
-| **Local Drop** | Direct peer-to-peer file sharing over the same Wi-Fi/LAN via WebRTC — zero server upload | [/pairdrop](https://www.sendlyshare.com/pairdrop) |
-| **Screen Share** | Instant browser-based screen sharing with zero software downloads | [/screen](https://www.sendlyshare.com/screen) |
-| **Live Notepad** | Real-time collaborative notes synced across devices via room links | [/notepad](https://www.sendlyshare.com/notepad) |
-
----
-
-## Browser-Only Developer & Security Utilities
-
-All developer and security tools run locally inside your browser:
-
-| Category | Tool | Description | Link |
-| :--- | :--- | :--- | :--- |
-| **Dev Tools** | **JSON Formatter** | Beautify, validate & minify JSON payloads | [/json-formatter](https://www.sendlyshare.com/json-formatter) |
-| **Dev Tools** | **JSON Cracker** | Visualize nested JSON as an interactive node graph | [/json-cracker](https://www.sendlyshare.com/json-cracker) |
-| **Dev Tools** | **Diff Checker** | Compare code and text side-by-side | [/diff](https://www.sendlyshare.com/diff) |
-| **Dev Tools** | **Web to Text** | Convert any webpage into clean Markdown for AI/LLM workflows | [/web-to-text](https://www.sendlyshare.com/web-to-text) |
-| **Security** | **JWT Decoder** | Decode headers, payloads & verify claims locally | [/jwt](https://www.sendlyshare.com/jwt) |
-| **Security** | **Base64 Tool** | Encode & decode UTF-8 text and Unicode safely | [/base64](https://www.sendlyshare.com/base64) |
-| **Security** | **Password Auditor** | Check password entropy & strength in your browser | [/password-auditor](https://www.sendlyshare.com/password-auditor) |
-| **Security** | **Link Inspector** | Safely preview URLs, redirects & metadata | [/link-inspector](https://www.sendlyshare.com/link-inspector) |
+| Mode | Best For | Transport | Max Size | Retention | Login |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **[File Transfer](https://www.sendlyshare.com/)** | Sharing across different networks (PC ↔ Phone / Remote) | HTTPS + Cloudflare R2 | **1 GB** | Auto-expiring temporary window | None |
+| **[Local Drop](https://www.sendlyshare.com/pairdrop)** | Instant same-Wi-Fi / LAN transfers with zero server upload | Direct WebRTC DataChannel | Unlimited (device memory) | Never stored on server | None |
+| **[Screen Share](https://www.sendlyshare.com/screen)** | Quick remote debugging, demos & walkthroughs | Direct WebRTC DTLS/SRTP | Live stream | Ephemeral session | None |
+| **[Live Notepad](https://www.sendlyshare.com/notepad)** | Syncing links, code snippets & notes across devices | Real-time room sync | Text rooms | Temporary room lifecycle | None |
 
 ---
 
-## Privacy & Architecture
+## Detailed Feature Breakdown
 
-- **Zero Accounts Required:** Start sharing or debugging immediately with no signup walls.
-- **Ephemeral Cloud Transfers:** Temporary links expire automatically — no permanent file archives.
-- **Optional Browser AES Lock:** Password-locked transfers up to 50 MB encrypt inside your browser before upload.
-- **Direct WebRTC P2P:** Local Drop and Screen Share connect devices directly over DTLS/SRTP.
+### 1. Temporary Cloud File Transfer ([sendlyshare.com](https://www.sendlyshare.com/))
+- **Up to 1 GB per transfer** with direct presigned uploads and parallel chunked fallback for reliability on slow or restricted networks.
+- **6-Digit PIN, Direct Link & QR Code:** Scan with any phone camera or type the 6-digit code to download immediately.
+- **Optional Browser-Side AES Lock (up to 50 MB):** Add a password and your browser encrypts the file *before* upload — the password is never sent to or stored on the server.
+- **Automatic Expiry:** Links and objects are designed to expire automatically rather than build permanent user archives.
 
----
+### 2. Local Drop — Peer-to-Peer LAN Sharing ([/pairdrop](https://www.sendlyshare.com/pairdrop))
+- **Automatic Local Discovery:** Devices on the same Wi-Fi/network discover each other automatically with friendly device aliases.
+- **6-Digit Room Pairing:** Connect devices across different networks using a temporary 6-digit pairing PIN.
+- **Zero Server Upload:** File chunks stream directly between browsers over WebRTC DataChannels with flow-control backpressure and instant text messaging.
 
-## Links & Support
-
-- **Website:** [https://www.sendlyshare.com](https://www.sendlyshare.com/)
-- **About & Story:** [https://www.sendlyshare.com/about](https://www.sendlyshare.com/about)
-- **Contact & Support:** [https://www.sendlyshare.com/contact](https://www.sendlyshare.com/contact) (`support@sendlyshare.com`)
-- **System Status:** [Uptime Dashboard](https://stats.uptimerobot.com/Vpyi3XzTXh)
+### 3. Instant Screen Share ([/screen](https://www.sendlyshare.com/screen))
+- Share your entire screen, an
