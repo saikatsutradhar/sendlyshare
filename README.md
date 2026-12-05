@@ -1,4 +1,4 @@
-
+<div align="center">
 
 <a href="https://www.sendlyshare.com/">
   <img src="https://www.sendlyshare.com/sendly-mark.png" alt="SendlyShare logo" width="120" />
@@ -22,8 +22,7 @@ Open one clean tab on any phone or PC, share in seconds, and let transfers expir
 
 <br /><br />
 
-<!-- এখানে ১ নম্বর ছবি (Home Transfer পেজ) ড্র্যাগ-এন্ড-ড্রপ করো -->
-
+<img width="1918" height="868" alt="Screenshot 2026-12-05 175722" src="https://github.com/user-attachments/assets/199e9f1b-925e-4c3d-91dd-2e3197057721" />
 <sub>SendlyShare Home: transfer up to 1 GB with 6-digit PINs, QR codes, and optional browser-side AES password encryption.</sub>
 
 </div>
@@ -42,45 +41,46 @@ Need to move a build, PDF, or photo from your laptop to your phone—or help som
 
 ### 1. Instant Screen Share (Live Mirror)
 
-<!-- এখানে ২ নম্বর ছবি (Screen Share / Live Mirror) ড্র্যাগ-এন্ড-ড্রপ করো -->
+<img width="1918" height="867" alt="Screenshot 2026-12-05 175732" src="https://github.com/user-attachments/assets/53b6d894-3ee0-494b-9116-76737abd06b6" />
 
 <sub>Broadcast your screen or window in real time with a 6-digit access code—zero extensions or software downloads.</sub>
 
 ### 2. Local Drop — Peer-to-Peer LAN File Sharing
 
-<!-- এখানে ৩ নম্বর ছবি (Local Drop পেজ) ড্র্যাগ-এন্ড-ড্রপ করো -->
+<img width="1918" height="871" alt="Screenshot 2026-12-05 175738" src="https://github.com/user-attachments/assets/241c85dc-bf7f-4476-8e06-9a9fd68be855" />
 
 <sub>Automatic Wi-Fi device discovery and direct WebRTC DataChannel transfers with zero server upload (or pair across networks via 6-digit PIN).</sub>
 
 ### 3. Live Collaborative Notepad
 
-<!-- এখানে ৪ নম্বর ছবি (Live Notepad পেজ) ড্র্যাগ-এন্ড-ড্রপ করো -->
+<img width="1918" height="862" alt="Screenshot 2026-12-05 175754" src="https://github.com/user-attachments/assets/c9386f25-b06f-4a73-ab09-850ffcd4f17a" />
+
 
 <sub>Share a room code to write, format, and sync text or code snippets across devices in real time.</sub>
 
 ### 4. Built-in 12+ Free Tools Suite
 
-<!-- এখানে ৭ নম্বর ছবি (File Transfer → JSON Formatter কার্ড গ্রিড) ড্র্যাগ-এন্ড-ড্রপ করো -->
+<img width="1118" height="845" alt="Screenshot 2026-12-05 180121" src="https://github.com/user-attachments/assets/7b6bb13c-6460-465a-a1cb-d8387600c419" />
 
 <br />
 
-<!-- এখানে ৮ নম্বর ছবি (JSON Cracker → Link Inspector কার্ড গ্রিড) ড্র্যাগ-এন্ড-ড্রপ করো -->
+<img width="1105" height="845" alt="Screenshot 2026-12-05 180136" src="https://github.com/user-attachments/assets/83de3a47-b7a1-4c58-9bf4-e53d74fec922" />
 
 <sub>From 1 GB file transfers and live collaboration to JSON Cracker, Web to Text (LLM Ready), JWT Decoder, Password Auditor, and Link Inspector.</sub>
 
 ### 5. Why Choose Sendly & Key Advantages
 
-<!-- এখানে ৬ নম্বর ছবি (Why Choose Sendly / Transfer Mood Lab) ড্র্যাগ-এন্ড-ড্রপ করো -->
+<img width="1722" height="720" alt="Screenshot 2026-12-05 180020" src="https://github.com/user-attachments/assets/c72dcb6b-b8ba-4504-8fea-70ec92c36be9" />
 
 <br />
 
-<!-- এখানে ৯ নম্বর ছবি (Key Advantages of Sendly) ড্র্যাগ-এন্ড-ড্রপ করো -->
+<img width="1388" height="793" alt="Screenshot 2026-12-05 180153" src="https://github.com/user-attachments/assets/57ecc1b5-a44b-4178-8308-f2dd2c8fafa6" />
 
 <sub>Zero accounts required, 1 GB cloud relay + unlimited LAN P2P, optional AES-256-CBC browser encryption, and cross-platform PWA support.</sub>
 
 ### 6. Origin Story & Maker
 
-<!-- এখানে ৫ নম্বর ছবি (About Us / How the Idea Started) ড্র্যাগ-এন্ড-ড্রপ করো -->
+<img width="1598" height="857" alt="Screenshot 2026-12-05 175947" src="https://github.com/user-attachments/assets/34b3e2f0-df54-492c-8a68-56b89d2e2665" />
 
 <sub>Independent web application launched in March 2026 — built for fast, everyday privacy-first sharing.</sub>
 
