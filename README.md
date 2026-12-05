@@ -4,30 +4,7 @@
   <img src="https://www.sendlyshare.com/sendly-mark.png" alt="SendlyShare Logo" width="84" />
 </a>
 
-# SendlyShare
 
-**Fast, account-free 1 GB file sharing, WebRTC peer-to-peer LAN drop, instant screen share, live notepad & browser-only developer tools.**
-
-[![Live App](https://img.shields.io/badge/Live%20App-sendlyshare.com-2563eb?style=for-the-badge)](https://www.sendlyshare.com/)
-[![Max Transfer](https://img.shields.io/badge/Cloud%20Transfer-Up%20to%201%20GB-0ea5e9?style=for-the-badge)](https://www.sendlyshare.com/)
-[![LAN P2P](https://img.shields.io/badge/Local%20Drop-WebRTC%20P2P-10b981?style=for-the-badge)](https://www.sendlyshare.com/pairdrop)
-[![Zero Logins](https://img.shields.io/badge/Accounts-Zero%20Required-6366f1?style=for-the-badge)](https://www.sendlyshare.com/about)
-
-[Open Web App](https://www.sendlyshare.com/) • [Local Drop](https://www.sendlyshare.com/pairdrop) • [How It Works](https://www.sendlyshare.com/how-it-works) • [About](https://www.sendlyshare.com/about) • [Blog](https://www.sendlyshare.com/blog)
-
-<br />
-
-<a href="https://www.sendlyshare.com/">
-  <img src="https://www.sendlyshare.com/thumbnail.png" alt="SendlyShare — Fast, Account-Free File Sharing & Privacy Tools" width="760" />
-</a>
-
-</div>
-
-<div align="center">
-
-<a href="https://www.sendlyshare.com/">
-  <img src="https://www.sendlyshare.com/thumbnail.png" alt="SendlyShare — Fast, Account-Free File Sharing & Privacy Tools" width="760" />
-</a>
 
 # SendlyShare
 
