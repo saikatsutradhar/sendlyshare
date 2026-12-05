@@ -1,124 +1,122 @@
 <div align="center">
 
 <a href="https://www.sendlyshare.com/">
-  <img src="https://www.sendlyshare.com/sendly-mark.png" alt="SendlyShare Logo" width="84" />
+  <img src="https://www.sendlyshare.com/sendly-mark.png" alt="SendlyShare logo" width="120" />
 </a>
 
-# SendlyShare
+# SendlyShare: Fast, Account-Free Sharing & Privacy Tools
 
-**Fast, account-free 1 GB file sharing, WebRTC peer-to-peer LAN drop, instant screen share, live notepad & browser-only developer tools.**
+**Share files up to 1 GB, beam over Wi-Fi via WebRTC, and run dev tools locally.**
 
-[![Live App](https://img.shields.io/badge/Live%20App-sendlyshare.com-2563eb?style=for-the-badge)](https://www.sendlyshare.com/)
-[![Max Transfer](https://img.shields.io/badge/Cloud%20Transfer-Up%20to%201%20GB-0ea5e9?style=for-the-badge)](https://www.sendlyshare.com/)
-[![LAN P2P](https://img.shields.io/badge/Local%20Drop-WebRTC%20P2P-10b981?style=for-the-badge)](https://www.sendlyshare.com/pairdrop)
-[![Zero Logins](https://img.shields.io/badge/Accounts-Zero%20Required-6366f1?style=for-the-badge)](https://www.sendlyshare.com/about)
-[![Launched](https://img.shields.io/badge/Launched-March%202026-0f172a?style=for-the-badge)](https://www.sendlyshare.com/about)
+No signups, no 25 MB email limits, no desktop installs.<br />
+Open one clean tab on any phone or PC, share in seconds, and let transfers expire automatically.
 
-[Open Web App](https://www.sendlyshare.com/) • [Local Drop](https://www.sendlyshare.com/pairdrop) • [Screen Share](https://www.sendlyshare.com/screen) • [Live Notepad](https://www.sendlyshare.com/notepad) • [How It Works](https://www.sendlyshare.com/how-it-works) • [About](https://www.sendlyshare.com/about)
+[![GitHub stars](https://img.shields.io/github/stars/saikatsutradhar/sendlyshare?style=flat-square&logo=github)](https://github.com/saikatsutradhar/sendlyshare/stargazers)
+[![Cloud Transfer](https://img.shields.io/badge/Cloud%20Transfer-Up%20to%201%20GB-2563eb?style=flat-square)](https://www.sendlyshare.com/)
+[![Local Drop](https://img.shields.io/badge/Local%20Drop-WebRTC%20P2P-10b981?style=flat-square)](https://www.sendlyshare.com/pairdrop)
+[![Zero Logins](https://img.shields.io/badge/Accounts-Zero%20Required-6366f1?style=flat-square)](https://www.sendlyshare.com/about)
 
 <br />
 
-<a href="https://www.sendlyshare.com/">
-  <img src="https://www.sendlyshare.com/thumbnail.png" alt="SendlyShare — Fast, Account-Free File Sharing & Privacy Tools" width="760" />
-</a>
+<a href="https://www.sendlyshare.com/"><img alt="Open SendlyShare" src="https://img.shields.io/badge/Open%20SendlyShare-2563EB?style=for-the-badge" height="40"></a> <a href="https://www.sendlyshare.com/pairdrop"><img alt="Try Local Drop" src="https://img.shields.io/badge/Try%20Local%20Drop-10B981?style=for-the-badge" height="40"></a> <a href="https://x.com/sendlyshare"><img alt="Follow on X" src="https://img.shields.io/badge/Follow%20us%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white" height="40"></a>
+
+<br /><br />
+
+<!-- এখানে ১ নম্বর ছবি (Home Transfer পেজ) ড্র্যাগ-এন্ড-ড্রপ করো -->
+
+<sub>SendlyShare Home: transfer up to 1 GB with 6-digit PINs, QR codes, and optional browser-side AES password encryption.</sub>
 
 </div>
 
 ---
 
-## Overview
+## What SendlyShare does
 
-**SendlyShare** (also known as **Sendly**) is an independent, privacy-first web application built to eliminate the friction of everyday cross-device sharing and developer debugging.
+Need to move a build, PDF, or photo from your laptop to your phone—or help someone debug over a quick screen share—without hitting login walls or sketchy ad-heavy portals?
 
-Instead of forcing signups, hitting 25 MB email attachment caps, installing desktop software, or pasting sensitive payloads into ad-heavy websites, SendlyShare gives you temporary encrypted file transfers, direct peer-to-peer LAN sharing, real-time collaboration, and local browser utilities in one fast tab.
-
-<div align="center">
-  <img src="https://www.sendlyshare.com/images/about-hero.jpg" alt="SendlyShare Cross-Device Sharing & Privacy Tools" width="680" />
-</div>
+**SendlyShare** combines ephemeral cloud transfers, direct peer-to-peer Wi-Fi/LAN sharing, real-time collaboration, and 8 browser-only developer & security utilities into one fast web app. Cloud links expire automatically, optional password locking encrypts files right inside your browser, and developer tools run locally without uploading your payloads.
 
 ---
 
-## Transfer Modes at a Glance
+## Live Application Showcases
 
-| Mode | Best For | Transport | Max Size | Retention | Login |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **[File Transfer](https://www.sendlyshare.com/)** | Sharing across different networks (PC ↔ Phone / Remote) | HTTPS + Cloudflare R2 | **1 GB** | Auto-expiring temporary window | None |
-| **[Local Drop](https://www.sendlyshare.com/pairdrop)** | Instant same-Wi-Fi / LAN transfers with zero server upload | Direct WebRTC DataChannel | Unlimited (device memory) | Never stored on server | None |
-| **[Screen Share](https://www.sendlyshare.com/screen)** | Quick remote debugging, demos & walkthroughs | Direct WebRTC DTLS/SRTP | Live stream | Ephemeral session | None |
-| **[Live Notepad](https://www.sendlyshare.com/notepad)** | Syncing links, code snippets & notes across devices | Real-time room sync | Text rooms | Temporary room lifecycle | None |
+### 1. Instant Screen Share (Live Mirror)
 
----
+<!-- এখানে ২ নম্বর ছবি (Screen Share / Live Mirror) ড্র্যাগ-এন্ড-ড্রপ করো -->
 
-## Detailed Feature Breakdown
+<sub>Broadcast your screen or window in real time with a 6-digit access code—zero extensions or software downloads.</sub>
 
-### 1. Temporary Cloud File Transfer ([sendlyshare.com](https://www.sendlyshare.com/))
-- **Up to 1 GB per transfer** with direct presigned uploads and parallel chunked fallback for reliability on slow or restricted networks.
-- **6-Digit PIN, Direct Link & QR Code:** Scan with any phone camera or type the 6-digit code to download immediately.
-- **Optional Browser-Side AES Lock (up to 50 MB):** Add a password and your browser encrypts the file *before* upload — the password is never sent to or stored on the server.
-- **Automatic Expiry:** Links and objects are designed to expire automatically rather than build permanent user archives.
+### 2. Local Drop — Peer-to-Peer LAN File Sharing
 
-### 2. Local Drop — Peer-to-Peer LAN Sharing ([/pairdrop](https://www.sendlyshare.com/pairdrop))
-- **Automatic Local Discovery:** Devices on the same Wi-Fi/network discover each other automatically with friendly device aliases.
-- **6-Digit Room Pairing:** Connect devices across different networks using a temporary 6-digit pairing PIN.
-- **Zero Server Upload:** File chunks stream directly between browsers over WebRTC DataChannels with flow-control backpressure and instant text messaging.
+<!-- এখানে ৩ নম্বর ছবি (Local Drop পেজ) ড্র্যাগ-এন্ড-ড্রপ করো -->
 
-### 3. Instant Screen Share ([/screen](https://www.sendlyshare.com/screen))
-- Share your entire screen, an application window, or a single browser tab via a shareable link.
-- Works directly inside modern desktop and mobile browsers — no extensions or desktop clients needed.
+<sub>Automatic Wi-Fi device discovery and direct WebRTC DataChannel transfers with zero server upload (or pair across networks via 6-digit PIN).</sub>
 
-### 4. Live Notepad ([/notepad](https://www.sendlyshare.com/notepad))
-- Create or join a room instantly to collaborate on text, commands, or quick notes across your laptop and phone in real time.
+### 3. Live Collaborative Notepad
 
----
+<!-- এখানে ৪ নম্বর ছবি (Live Notepad পেজ) ড্র্যাগ-এন্ড-ড্রপ করো -->
 
-## Browser-Only Developer & Security Utilities
+<sub>Share a room code to write, format, and sync text or code snippets across devices in real time.</sub>
 
-Every utility below executes locally in your browser's JavaScript runtime without uploading your payloads to SendlyShare servers:
+### 4. Built-in 12+ Free Tools Suite
 
-| Category | Tool | Key Capabilities | Link |
-| :--- | :--- | :--- | :--- |
-| **Dev Tools** | **JSON Formatter** | Beautify (2/4-space), validate RFC 8259 syntax with line/column errors & minify JSON | [/json-formatter](https://www.sendlyshare.com/json-formatter) |
-| **Dev Tools** | **JSON Cracker** | Render complex nested JSON into an interactive, zoomable node graph with PNG/SVG export | [/json-cracker](https://www.sendlyshare.com/json-cracker) |
-| **Dev Tools** | **Diff Checker** | Side-by-side and inline diff comparison for code, configs & plain text | [/diff](https://www.sendlyshare.com/diff) |
-| **Dev Tools** | **Web to Text** | Extract clean, structured Markdown from webpages for AI/LLM prompts & reading | [/web-to-text](https://www.sendlyshare.com/web-to-text) |
-| **Security** | **JWT Decoder** | Inspect JWT headers, payloads, expiration (`exp`/`iat`) & verify signatures locally | [/jwt](https://www.sendlyshare.com/jwt) |
-| **Security** | **Base64 Tool** | Encode & decode UTF-8 text (including Bengali, Hindi & emojis) and URL-safe Base64 | [/base64](https://www.sendlyshare.com/base64) |
-| **Security** | **Password Auditor** | Measure Shannon entropy, crack-time estimates & optional k-anonymity breach checks | [/password-auditor](https://www.sendlyshare.com/password-auditor) |
-| **Security** | **Link Inspector** | Safely preview suspicious URLs, redirect chains & page metadata | [/link-inspector](https://www.sendlyshare.com/link-inspector) |
+<!-- এখানে ৭ নম্বর ছবি (File Transfer → JSON Formatter কার্ড গ্রিড) ড্র্যাগ-এন্ড-ড্রপ করো -->
+
+<br />
+
+<!-- এখানে ৮ নম্বর ছবি (JSON Cracker → Link Inspector কার্ড গ্রিড) ড্র্যাগ-এন্ড-ড্রপ করো -->
+
+<sub>From 1 GB file transfers and live collaboration to JSON Cracker, Web to Text (LLM Ready), JWT Decoder, Password Auditor, and Link Inspector.</sub>
+
+### 5. Why Choose Sendly & Key Advantages
+
+<!-- এখানে ৬ নম্বর ছবি (Why Choose Sendly / Transfer Mood Lab) ড্র্যাগ-এন্ড-ড্রপ করো -->
+
+<br />
+
+<!-- এখানে ৯ নম্বর ছবি (Key Advantages of Sendly) ড্র্যাগ-এন্ড-ড্রপ করো -->
+
+<sub>Zero accounts required, 1 GB cloud relay + unlimited LAN P2P, optional AES-256-CBC browser encryption, and cross-platform PWA support.</sub>
+
+### 6. Origin Story & Maker
+
+<!-- এখানে ৫ নম্বর ছবি (About Us / How the Idea Started) ড্র্যাগ-এন্ড-ড্রপ করো -->
+
+<sub>Independent web application launched in March 2026 — built for fast, everyday privacy-first sharing.</sub>
 
 ---
 
-## Privacy & Security Architecture
+## All 12 Tools Quick Links
 
-- **No Accounts, No Signup Walls:** Every service works immediately without creating an account.
-- **Transport & Peer Encryption:** Cloud transfers run over HTTPS/TLS; WebRTC P2P streams (Local Drop & Screen Share) use encrypted DTLS/SRTP channels.
-- **Client-Side First:** Optional file password locking (up to 50 MB) and all developer/security tools run locally in your browser.
-- **Minimal Technical Logs & Auto-Purge:** Only minimal operational/security metadata is retained on a rolling 30-day window for abuse prevention and reliability — never file contents or passwords.
+| Category | Tool | Link |
+| :--- | :--- | :--- |
+| **Main Services** | **File Transfer** (1 GB + 6-digit PIN / QR) | [sendlyshare.com](https://www.sendlyshare.com/) |
+| **Main Services** | **Screen Share** (WebRTC Live Mirror) | [sendlyshare.com/screen](https://www.sendlyshare.com/screen) |
+| **Main Services** | **Local Drop** (P2P LAN Discovery) | [sendlyshare.com/pairdrop](https://www.sendlyshare.com/pairdrop) |
+| **Main Services** | **Live Notepad** (Real-time Sync) | [sendlyshare.com/notepad](https://www.sendlyshare.com/notepad) |
+| **Dev Tools** | **Diff Checker** | [sendlyshare.com/diff](https://www.sendlyshare.com/diff) |
+| **Dev Tools** | **JSON Formatter** | [sendlyshare.com/json-formatter](https://www.sendlyshare.com/json-formatter) |
+| **Dev Tools** | **JSON Cracker** (Node Graph) | [sendlyshare.com/json-cracker](https://www.sendlyshare.com/json-cracker) |
+| **Dev Tools** | **Web to Text** (LLM Markdown) | [sendlyshare.com/web-to-text](https://www.sendlyshare.com/web-to-text) |
+| **Security Tools** | **Password Auditor** | [sendlyshare.com/password-auditor](https://www.sendlyshare.com/password-auditor) |
+| **Security Tools** | **Link Inspector** | [sendlyshare.com/link-inspector](https://www.sendlyshare.com/link-inspector) |
+| **Security Tools** | **Base64 Tool** | [sendlyshare.com/base64](https://www.sendlyshare.com/base64) |
+| **Security Tools** | **JWT Decoder** | [sendlyshare.com/jwt](https://www.sendlyshare.com/jwt) |
 
 ---
 
-## Supported Platforms
+## Resources & Support
 
-- **Desktop:** Chrome, Edge, Firefox, Brave, Safari (Windows, macOS, Linux)
-- **Mobile:** Chrome & Safari on Android and iOS (responsive UI + dark/light theme support)
-- **Zero Installation:** Runs 100% in the browser (installable as a PWA if desired)
-
----
-
-## Resources, Legal & Support
-
-- **Website:** [https://www.sendlyshare.com](https://www.sendlyshare.com/)
-- **About & Story:** [https://www.sendlyshare.com/about](https://www.sendlyshare.com/about)
-- **How It Works:** [https://www.sendlyshare.com/how-it-works](https://www.sendlyshare.com/how-it-works)
-- **Why Use SendlyShare:** [https://www.sendlyshare.com/why-use-sendly](https://www.sendlyshare.com/why-use-sendly)
-- **Blog & Technical Guides:** [https://www.sendlyshare.com/blog](https://www.sendlyshare.com/blog)
-- **Privacy Policy:** [https://www.sendlyshare.com/privacy-policy](https://www.sendlyshare.com/privacy-policy)
-- **Terms of Service:** [https://www.sendlyshare.com/terms-of-service](https://www.sendlyshare.com/terms-of-service)
-- **Contact & Support:** [https://www.sendlyshare.com/contact](https://www.sendlyshare.com/contact) (`support@sendlyshare.com`)
+- **Website:** [sendlyshare.com](https://www.sendlyshare.com/)
+- **About & Story:** [sendlyshare.com/about](https://www.sendlyshare.com/about)
+- **How It Works:** [sendlyshare.com/how-it-works](https://www.sendlyshare.com/how-it-works)
+- **Privacy Policy:** [sendlyshare.com/privacy-policy](https://www.sendlyshare.com/privacy-policy)
+- **Terms of Service:** [sendlyshare.com/terms-of-service](https://www.sendlyshare.com/terms-of-service)
+- **Contact:** [sendlyshare.com/contact](https://www.sendlyshare.com/contact) (`support@sendlyshare.com`)
 - **System Status:** [Uptime Dashboard](https://stats.uptimerobot.com/Vpyi3XzTXh)
 
 ---
 
 <div align="center">
-  <sub>Built and maintained by <a href="https://github.com/saikatsutradhar">Saikat Sutradhar</a> • Independent Web App</sub>
+  <sub>Built by <a href="https://github.com/saikatsutradhar">Saikat Sutradhar</a> • Independent Web App</sub>
 </div>
